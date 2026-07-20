@@ -11,7 +11,7 @@ validation.
 ---
 
 ## Phase 0 — Foundation (current)
-- [x] Fork baseline: shallow clone of ARMSX2 into this workspace
+- [x] Baseline: ARMSX2 source vendored into this repo (flat layout, standalone git repo)
 - [ ] Inventory the codebase: UI structure (Android app), emulator core, renderer
 - [x] Verify baseline builds (debug APK builds green; see AGENTS.md for env gotchas)
 - [x] Establish project conventions: `AGENTS.md` with build notes

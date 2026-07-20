@@ -33,4 +33,6 @@ UI and broad Android/iOS hardware support. See `ROADMAP.md` for the plan.
 
 ## Environment warnings
 - The I: drive has bad sectors (as of 2026-07): mirror modified sources to
-  `C:/armsx2-backup/` after edits; if Gradle caches corrupt, delet
+  `C:/armsx2-backup/` after edits; if Gradle caches corrupt, delete `app/build`,
+  `app/.cxx` and retry; `--project-cache-dir C:/Users/<user>/.gradle-mps2-project-cache`
+  is the fallback.
